@@ -1,9 +1,11 @@
 # 왜 그럴까 연구소 · 쇼츠 스튜디오
 
-유튜브 쇼츠 채널 **왜 그럴까 연구소** (`@whygeureolkalab`)의 공개 제작 허브입니다.
+유튜브 쇼츠 · 틱톡 채널 **왜 그럴까 연구소** (`@whygeureolkalab`)의 공개 제작 허브입니다.
 정적 HTML/CSS/JS 사이트로 GitHub Pages에서 서빙됩니다.
 
 - 라이브: https://waatch8251610-jpg.github.io/why-lab-studio/
+- 유튜브: https://youtube.com/@whygeureolkalab
+- 틱톡: https://www.tiktok.com/@whygeureolkalab
 - 기준일: 2026-12-25 (YouTube Studio 수치)
 
 ## 구성

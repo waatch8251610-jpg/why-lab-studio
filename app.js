@@ -86,6 +86,8 @@
     $('#tagline').textContent = m.tagline;
     $('#channel-link').href = m.channelUrl;
     $('#channel-handle').textContent = m.handle;
+    const tiktokLink = $('#tiktok-link');
+    if (tiktokLink && m.tiktokUrl) tiktokLink.href = m.tiktokUrl;
     $('#updated').textContent = m.updated;
     $('#data-note').textContent = m.dataNote;
   }

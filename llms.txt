@@ -1,7 +1,7 @@
 # 왜 그럴까 연구소 — 쇼츠 스튜디오
 
 > 유튜브 쇼츠 채널 '왜 그럴까 연구소'(@whygeureolkalab)의 제작 허브. 정적 공개 페이지, 로그인 불필요.
-> 기준일: 2026-12-25 · 채널: https://youtube.com/@whygeureolkalab
+> 기준일: 2026-12-25 · 채널: https://youtube.com/@whygeureolkalab · 틱톡: https://www.tiktok.com/@whygeureolkalab
 
 ## 핵심 파일
 - https://waatch8251610-jpg.github.io/why-lab-studio/data.json — 전체 데이터(JSON): meta, kpis, milestones, performance, episodes, reserves, playbook, meeting, muse
