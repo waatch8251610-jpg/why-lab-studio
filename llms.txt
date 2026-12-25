@@ -1,0 +1,29 @@
+# 왜 그럴까 연구소 — 쇼츠 스튜디오
+
+> 유튜브 쇼츠 채널 '왜 그럴까 연구소'(@whygeureolkalab)의 제작 허브. 정적 공개 페이지, 로그인 불필요.
+> 기준일: 2026-12-25 · 채널: https://youtube.com/@whygeureolkalab
+
+## 핵심 파일
+- https://waatch8251610-jpg.github.io/why-lab-studio/data.json — 전체 데이터(JSON): meta, kpis, milestones, performance, episodes, reserves, playbook, meeting, muse
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep02-boryeong.txt — 2부 「보령 해저터널」 뮤즈 프롬프트 전문(플레인 텍스트)
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep02-boryeong.md — 2부 제작 패키지
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep03-geoga.txt — 3부 「거가대교 침매터널」 뮤즈 프롬프트 전문(플레인 텍스트)
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep03-geoga.md — 3부 제작 패키지
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep03/cut1-sinking.webp — 3부 베이스 이미지 ① 가라앉는 함체 (756×1344)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep03/cut2-towing.webp — 3부 베이스 이미지 ② 예인
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep03/cut3-joining.webp — 3부 베이스 이미지 ③ 접합
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep03/cut4-tunnel-drive.webp — 3부 베이스 이미지 ④ 터널 주행
+- (각 이미지의 .jpg 대체 파일도 같은 경로에 있음)
+
+## 사용 순서
+1. data.json을 읽어 meta · episodes · playbook · meeting을 확인한다.
+2. 2부·3부는 prompts/ep02-boryeong.txt · prompts/ep03-geoga.txt를 그대로 복사해 뮤즈에 입력한다.
+3. 3부 베이스 이미지 4장은 assets/ep03/에서 내려받아 Kling I2V 시작 이미지로 쓴다.
+4. 4·5·6부는 data.json의 episodes에서 확정 주제·수치·컷 구성을 확인한다(뮤즈 프롬프트는 12/29 패키지에서 추가).
+
+## 채널 확정 규칙 (요약)
+- 길이 42~45초(하드캡 48초) · 0~3초 실사 클로즈업 + 선언형 반전(질문형 금지)
+- 실사 65% 이상 : 도식 35% 이하 · 도식 1컷 최대 5초 · 도식 1컷 → 실사 1컷 교차
+- 마지막 1초 Double Payoff 루프 · Studio '관련 동영상'으로 다음 편 연결 · 한 단어/이지선다형 고정 댓글
+- AI 변경·합성 콘텐츠 라벨 ON · 실제 구조물 왜곡 금지 · 확정 수치만 사용
+- Kling AI: 5초 Standard 무음 10cr · 편당 24~34cr · 오디오 자동 생성 OFF
