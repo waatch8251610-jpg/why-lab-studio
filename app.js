@@ -9,7 +9,7 @@
   const FILTERS = [
     { key: 'all', label: '전체' },
     { key: 'published', label: '게시 완료' },
-    { key: 'upcoming', label: '확정 대기' },
+    { key: 'upcoming', label: '패키지 완성·대기' },
     { key: 'reserve', label: '예비 후보' },
   ];
 
