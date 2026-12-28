@@ -338,7 +338,7 @@
     return {
       all: eps.length + res.length,
       published: eps.filter((e) => e.status === '게시 완료').length,
-      upcoming: eps.filter((e) => e.status === '확정 대기').length,
+      upcoming: eps.filter((e) => e.status === '확정 대기' || e.status === '패키지 완성').length,
       reserve: res.length,
     };
   }
@@ -367,7 +367,7 @@
       let show = false;
       if (key === 'all') show = true;
       else if (key === 'published') show = st === '게시 완료';
-      else if (key === 'upcoming') show = st === '확정 대기';
+      else if (key === 'upcoming') show = st === '확정 대기' || st === '패키지 완성';
       card.hidden = !show;
     });
 
@@ -378,9 +378,9 @@
     $('#res-grid').hidden = !(key === 'all' || key === 'reserve');
 
     const notes = {
-      all: '게시 완료 3편 + 확정 대기 3편',
+      all: '게시 완료 3편 + 패키지 완성 1편 + 확정 대기 2편',
       published: '게시 완료 3편 — 1부 TBM · 2부 보령 해저터널 · 3부 거가대교 침매터널',
-      upcoming: '확정 대기 3편 — 12/29 18:17 패키지 제작 예정',
+      upcoming: '패키지 완성 1편(4부, 12/28~29 공개 권장) + 확정 대기 2편(5·6부, 12/31 루틴 예정)',
       reserve: '',
     };
     $('#ep-group-note').textContent = notes[key] || '';
