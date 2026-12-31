@@ -6,15 +6,15 @@
 - 라이브: https://waatch8251610-jpg.github.io/why-lab-studio/
 - 유튜브: https://youtube.com/@whygeureolkalab
 - 틱톡: https://www.tiktok.com/@whygeureolkalab
-- 기준일: 2026-12-25 (YouTube Studio 수치)
+- 기준일: 2026-12-31 (YouTube Studio 수치 2026-12-27 실측 · 최신 패키지 도로의 비밀 2부)
 
 ## 구성
 | 경로 | 내용 |
 |---|---|
 | `index.html` · `styles.css` · `app.js` | 사이트 (5개 탭: 현황판 · 에피소드 & 프롬프트 · 제작 규칙 & 공식 · AI 회의실 · 뮤즈 연동) |
 | `data.json` | 전체 데이터 (메타 · KPI · 마일스톤 · 성과 · 에피소드 · 예비 후보 · 규칙 · AI 회의실) |
-| `prompts/` | 2부·3부 뮤즈 프롬프트 전문(`*.txt`)과 제작 패키지(`*.md`) |
-| `assets/ep03/` | 3부 9:16 실사 베이스 이미지 4장 (WebP · JPG) |
+| `prompts/` | 뮤즈 프롬프트 전문(`*.txt`)과 제작 패키지(`*.md`) — 최신 `ep05-brine-sprayer.*` |
+| `assets/ep03/` · `assets/ep04/` · `assets/ep05/` | 회차별 9:16 실사 베이스 이미지 4장 (WebP · JPG) |
 | `llms.txt` | AI·크롤러용 플레인 텍스트 안내 |
 
 ## 뮤즈(Muse) 연동
