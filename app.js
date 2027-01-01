@@ -233,6 +233,32 @@
     </div>`;
   }
 
+  function hyperframesHtml(hf) {
+    return `
+    <div class="hf-box">
+      <div class="gallery-head">
+        <h4>${esc(hf.title || 'HyperFrames 도식 컷')}</h4>
+        <span>1080×1920 · 30fps · 5.0초 · 무음 · MP4</span>
+      </div>
+      <div class="hf-body">
+        <a class="hf-poster" href="${esc(hf.mp4)}" target="_blank" rel="noopener" aria-label="${esc(hf.title || '도식 MP4')} 열기">
+          <picture>
+            <source srcset="${esc(hf.poster)}" type="image/webp">
+            <img src="${esc(hf.posterJpg || hf.poster)}" alt="${esc(hf.title || 'HyperFrames 도식')} 대표 프레임" width="1080" height="1920" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="hf-info">
+          <p>${esc(hf.note || '')}</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="${esc(hf.mp4)}" target="_blank" rel="noopener">▶ 도식 MP4 열기</a>
+            <a class="btn" href="${esc(hf.mp4)}" download>↓ MP4 다운로드</a>
+            ${hf.usage ? `<a class="btn" href="${esc(hf.usage)}" target="_blank" rel="noopener">↗ 사용 안내</a>` : ''}
+          </div>
+        </div>
+      </div>
+    </div>`;
+  }
+
   function epCard(ep) {
     const done = ep.status === '게시 완료';
     const statusClass = done ? 'done' : 'upcoming';
@@ -289,6 +315,7 @@
       : '';
 
     const gallery = ep.images && ep.images.length ? galleryHtml(ep) : '';
+    const hf = ep.hyperframes ? hyperframesHtml(ep.hyperframes) : '';
     const lenLabel = /설계/.test(ep.length) ? ep.length : `길이 ${ep.length}`;
 
     return `
@@ -311,6 +338,7 @@
       ${infoGrid}
       ${diagnosis}
       ${gallery}
+      ${hf}
       ${actionsHtml}
       ${promptDetails}
     </article>`;
@@ -378,9 +406,9 @@
     $('#res-grid').hidden = !(key === 'all' || key === 'reserve');
 
     const notes = {
-      all: '게시 완료 3편 + 패키지 완성 1편 + 확정 대기 2편',
+      all: '게시 완료 3편 + 패키지 완성 3편(4·5·6부 = 도로의 비밀 1·2·3부)',
       published: '게시 완료 3편 — 1부 TBM · 2부 보령 해저터널 · 3부 거가대교 침매터널',
-      upcoming: '패키지 완성 1편(4부, 12/28~29 공개 권장) + 확정 대기 2편(5·6부, 12/31 루틴 예정)',
+      upcoming: '패키지 완성 3편 — 도로의 비밀 1부(4부) · 2부(5부, 1/1 공개 권장) · 3부(6부, 1/3 공개 권장 · 시리즈 완결)',
       reserve: '',
     };
     $('#ep-group-note').textContent = notes[key] || '';

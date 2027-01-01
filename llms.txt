@@ -1,42 +1,56 @@
 # 왜 그럴까 연구소 — 쇼츠 스튜디오
 
 > 유튜브 쇼츠 채널 '왜 그럴까 연구소'(@whygeureolkalab)의 제작 허브. 정적 공개 페이지, 로그인 불필요.
-> 기준일: 2026-12-31 · 채널: https://youtube.com/@whygeureolkalab · 틱톡: https://www.tiktok.com/@whygeureolkalab
+> 기준일: 2027-01-01 · 채널: https://youtube.com/@whygeureolkalab · 틱톡: https://www.tiktok.com/@whygeureolkalab
 
-## 핵심 파일 (최신: 도로의 비밀 2부 = 채널 통산 5부)
+## 핵심 파일 (최신: 도로의 비밀 3부 = 채널 통산 6부 · 시리즈 완결)
 - https://waatch8251610-jpg.github.io/why-lab-studio/data.json — 전체 데이터(JSON): meta, kpis, milestones, performance, episodes, reserves, playbook, meeting, muse
-- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep05-brine-sprayer.txt — 도로의 비밀 2부 「영하 51도에서도 얼지 않는 물의 정체」 뮤즈 프롬프트 전문(플레인 텍스트, 45초·9컷)
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep06-powerline-balls.txt — 도로의 비밀 3부 「전선 위 주황색 공 — 항공장애표시구」 뮤즈 프롬프트 전문(플레인 텍스트, 45초·9컷)
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep06-powerline-balls.md — 도로의 비밀 3부 제작 패키지(제목·검증 수치·Q32·타임라인·설명란·틱톡·프롬프트)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/cut1-ball-closeup.webp — 3부 베이스 이미지 ① 석양 역광 주황 공 클로즈업 (756×1344)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/cut2-span-valley.webp — 3부 베이스 이미지 ② 계곡 건너는 송전선 경간
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/cut3-orange-white-pair.webp — 3부 베이스 이미지 ③ 주황·흰 공 쌍
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/cut4-lineman-install.webp — 3부 베이스 이미지 ④ 철탑 작업자 설치
+- (각 이미지의 .jpg 대체 파일도 같은 경로에 있음)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/hyperframes/ep06_diagram_cut2_1080x1920.mp4 — 도식 #1(컷 2 · 5~10초) HyperFrames 모션 인포그래픽 완성본(1080×1920 · 30fps · 5.0초 · 무음 H.264)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/hyperframes/ep06_diagram_cut2_poster.webp — 도식 #1 대표 프레임 포스터(3.0초)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep06/hyperframes/README.txt — 도식 #1 사용 안내(컷 2 5~10초에 그대로 얹기)
+
+## 이전 회차 파일
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep05-brine-sprayer.txt — 도로의 비밀 2부(통산 5부) 「영하 51도에서도 얼지 않는 물의 정체」 뮤즈 프롬프트 전문(플레인 텍스트, 45초·9컷)
 - https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep05-brine-sprayer.md — 도로의 비밀 2부 제작 패키지(제목·검증 수치·Q30·타임라인·설명란·틱톡·프롬프트)
-- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep05/cut1-nozzle-spray-closeup.webp — 2부 베이스 이미지 ① 역광 속 고정 노즐의 염수 미스트 (756×1344)
+- https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep05/cut1-nozzle-spray-closeup.webp — 2부 베이스 이미지 ① 역광 속 고정 노즐의 염수 미스트
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep05/cut2-tunnel-approach-wet.webp — 2부 베이스 이미지 ② 눈 덮인 터널 입구, 젖은 차로
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep05/cut3-black-ice-bridge.webp — 2부 베이스 이미지 ③ 교량 가드레일 하단 노즐·센서
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep05/cut4-highway-safe-drive.webp — 2부 베이스 이미지 ④ 눈 그친 새벽 고속도로
-- (각 이미지의 .jpg 대체 파일도 같은 경로에 있음)
-
-## 이전 회차 파일
-- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep02-boryeong.txt — 2부 「보령 해저터널」 뮤즈 프롬프트 전문(플레인 텍스트)
-- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep02-boryeong.md — 2부 제작 패키지
-- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep03-geoga.txt — 3부 「거가대교 침매터널」 뮤즈 프롬프트 전문(플레인 텍스트)
-- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep03-geoga.md — 3부 제작 패키지
 - https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep04-truck-axle.txt — 4부(도로의 비밀 1부) 「트럭 가변축 — 공중에 뜬 바퀴」 뮤즈 프롬프트 전문(플레인 텍스트, 45초·9컷)
 - https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep04-truck-axle.md — 4부 제작 패키지(제목·수치·타임라인·설명란·틱톡·프롬프트)
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep04/cut1-lifted-wheel.webp — 4부 베이스 이미지 ① 공중에 뜬 가변축 바퀴 (756×1344)
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep04/cut2-loaded-axles-down.webp — 4부 베이스 이미지 ② 짐 실은 트럭, 세 축 모두 지면
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep04/cut3-suspension-detail.webp — 4부 베이스 이미지 ③ 에어 서스펜션·리프팅 액슬 하부
 - https://waatch8251610-jpg.github.io/why-lab-studio/assets/ep04/cut4-highway-rear-empty-lifted.webp — 4부 베이스 이미지 ④ 빈 트럭, 가변축 올린 채 주행
-- (3부는 assets/ep03/)
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep02-boryeong.txt — 2부 「보령 해저터널」 뮤즈 프롬프트 전문(플레인 텍스트)
+- https://waatch8251610-jpg.github.io/why-lab-studio/prompts/ep03-geoga.txt — 3부 「거가대교 침매터널」 뮤즈 프롬프트 전문(플레인 텍스트)
+- (2부·3부 제작 패키지 .md와 3부는 assets/ep03/에 있음)
 
 ## 사용 순서
 1. data.json을 읽어 meta · episodes · playbook · meeting을 확인한다.
-2. 도로의 비밀 2부(ep05)는 prompts/ep05-brine-sprayer.txt를 그대로 복사해 뮤즈에 입력한다(또는 data.json episodes의 ep05.musePrompt).
-3. 2부 베이스 이미지 4장은 assets/ep05/에서 내려받아 Kling I2V 3컷(0~5·25~30·35~40초)의 시작 이미지와 정지 실사 4컷(10~15·15~20·30~35·40~45초)으로 쓴다.
-4. 다음 회차 6부(도로의 비밀 3부 — 전선 위 주황색 공, 항공장애표시구)는 다음 루틴 패키지에서 프롬프트·실사 이미지가 추가된다(현재 data.json에 주제·수치 확정).
+2. 도로의 비밀 3부(ep06)는 prompts/ep06-powerline-balls.txt를 그대로 복사해 뮤즈에 입력한다(또는 data.json episodes의 ep06.musePrompt).
+3. 3부 베이스 이미지 4장은 assets/ep06/에서 내려받아 Kling I2V 3컷(0~5·25~30·35~40초)의 시작 이미지와 정지 실사 4컷(10~15·15~20·30~35·40~45초)으로 쓴다.
+4. 도식 #1(컷 2 · 5~10초)은 assets/ep06/hyperframes/ep06_diagram_cut2_1080x1920.mp4 완성본을 그대로 타임라인에 얹는다(추가 렌더 0).
+
+## 도로의 비밀 3부 확정 요약 (2027-01-01 · AI 회의실 Q32 11/11)
+- 제목: [도로의 비밀 3부] 전선 위 주황색 공, 새 쫓는 게 아닙니다 (대안: 지름 60cm 공을 30m마다 다는 이유 / 전선 위 주황색 공의 정체, 항공장애표시구)
+- 0~3초 B안(선언형 11/11): "저 주황색 공, 새 쫓는 게 아닙니다." → 3~5초 "비행기 표지입니다." / 첫 1초부터 전선 맨 위 주황 공이 바람에 흔들리는 느린 돌리 인(I2V)
+- 중반 2단 반박: "그럼 새가 전선에 부딪히지 말라고 단 걸까요?" → "아닙니다. 소리도 빛도 없습니다. 새 장치는 따로 있죠." (버드디버터·두루미 노란 방호관)
+- 길이 45초(9컷×5초) · I2V 3컷 30cr + 정지 실사 4컷 4cr + 도식 2컷 0cr = 34cr · 실사 77.8% : 도식 22.2% · 도식① HyperFrames 5초 MP4
+- 공개 권장: 2027-01-03(일) 19~21시 (2부 1/1 공개와 이틀 간격) · 도로의 비밀 시리즈 완결
+- 핵심 수치: 항공장애표시구 지름 60cm 이상(공항시설법 시행규칙 제28조·별표 10) · 간격 60cm↑ 30m / 80cm↑ 35m / 130cm↑ 40m 이내 · 가장 높은 가공지선에 설치 · 높이 60m 이상(고시 제30조 ②4호) · 국내 610mm 제품 약 6.8kg · 공중 1,000m·지상 300m에서 식별
 
 ## 도로의 비밀 2부 확정 요약 (2026-12-31 · AI 회의실 Q30 11/11)
 - 제목: [도로의 비밀 2부] 영하 51도에서도 얼지 않는 물의 정체 (대안: 눈길에 뿌리는 물, 맹물이 아닙니다 / 소금보다 30도 낮은 어는점, 눈길의 비밀)
 - 0~3초 B안(선언형): "이 물, 그냥 물이 아닙니다." → 3~5초 "염화칼슘 수용액입니다." / 초저앵글 노즐 역광 미스트 슬로모션(I2V)
 - 길이 45초(9컷×5초) · I2V 3컷 30cr + 정지 실사 4컷 4cr + 도식 2컷 0cr = 34cr · 실사 77.8% : 도식 22.2%
-- 공개 권장: 2027-01-01(금) 19~21시 (오늘 밤 완성 시 12-31 20:00 가능) · 3부는 1/3(토) 권장
 - 핵심 수치: CaCl₂ 30% 공융점 -51℃ · NaCl 23% -21℃ (FHWA) · 습염식 소금 70 + 30% 염화칼슘 수용액 30(무게 기준, 도로공사) · AI 관찰·주의·경계 3단계 → 경계 시 30분 간격 자동 분사
 
 ## 4부 확정 요약 (2026-12-28 · AI 회의실 Q18 9/9)
